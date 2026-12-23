@@ -1,129 +1,224 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:101B32,100:168BFF&height=190&section=header&text=PRATHAMESH%20ADARKAR&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=BUILD%20%7C%20LEARN%20%7C%20INNOVATE&descSize=15&descColor=00D9FF&descAlignY=60" width="100%" />
+<div align="center">
 
-### Hi, I'm Prathamesh 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B16,45:101B35,100:087DCE&height=220&section=header&text=PRATHAMESH%20ADARKAR&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING%20%7C%20WEB%20DEVELOPMENT&descSize=13&descColor=00D9FF&descAlignY=59&animation=fadeIn" width="100%"/>
 
-**B.Tech CS-AI Student | Software Developer | AI/ML Enthusiast**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Hello%2C+World!+I'm+Prathamesh+%F0%9F%91%8B;B.Tech+CS-AI+Student;Data+Science+Enthusiast;Machine+Learning+Enthusiast;Web+Development+Enthusiast;Building+Ideas+Into+Reality." />
 
-Building practical applications, exploring intelligent technologies and solving real-world problems.
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-168BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prathamesh1251090275-star)
-[![Python](https://img.shields.io/badge/Python-Learning-00BCEB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-168BFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathamesh-adarkar-38422940b/)
+### B.Tech CS-AI Student | Developer | Technology Enthusiast
+
+*Exploring Data. Building Intelligence. Developing Solutions.*
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-0D1528?style=for-the-badge&logo=github&logoColor=00D9FF)](https://github.com/prathamesh1251090275-star)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0D1528?style=for-the-badge&logo=linkedin&logoColor=168BFF)](https://www.linkedin.com/in/prathamesh-adarkar-38422940b/)
+[![Python](https://img.shields.io/badge/Python-Learning-0D1528?style=for-the-badge&logo=python&logoColor=FFD43B)](https://www.python.org/)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=prathamesh1251090275-star&label=PROFILE+VIEWS&color=168BFF&style=flat-square)
 
 </div>
 
 ---
 
-## 🔹 ABOUT ME
+## 01. ABOUT ME
 
-- 🎓 Computer Science & Artificial Intelligence undergraduate.
-- 💻 Interested in Software Engineering and Development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🌱 Currently strengthening Data Structures & Algorithms.
-- 🚀 Passionate about building practical and impactful applications.
-- 🧩 Enjoy learning new technologies and solving technical challenges.
+```cpp
+class Developer {
+public:
+    string name = "Prathamesh Adarkar";
+    string degree = "B.Tech - Computer Science & AI";
 
----
+    vector<string> interests = {
+        "Data Science",
+        "Machine Learning",
+        "Web Development",
+        "Software Engineering",
+        "Artificial Intelligence"
+    };
 
-## ⚡ TECH STACK
+    string currently_learning = "DSA & Software Development";
 
-**Programming Languages**
+    string philosophy =
+        "Build. Learn. Improve. Repeat.";
+};
+```
 
-![C++](https://img.shields.io/badge/C%2B%2B-168BFF?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-00BCEB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-101B32?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-168BFF?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Web Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-168BFF?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-00BCEB?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-101B32?style=for-the-badge&logo=react&logoColor=00D9FF)
-
-**Tools & Technologies**
-
-![Git](https://img.shields.io/badge/Git-168BFF?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-101B32?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-00BCEB?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-168BFF?style=for-the-badge&logo=sqlite&logoColor=white)
+- 🎓 Computer Science and Artificial Intelligence undergraduate.
+- 📊 Enthusiastic about Data Science and data-driven insights.
+- 🤖 Exploring Machine Learning and Artificial Intelligence.
+- 🌐 Passionate about Web Development and interactive applications.
+- 💻 Strengthening programming, DSA and problem-solving skills.
+- 🚀 Interested in transforming real-world challenges into practical technology solutions.
+- 🌱 Believe in continuous learning and hands-on development.
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 02. TECHNICAL ARSENAL
 
-### 🌾 PikMitra
-**AI-Powered Agricultural Recommendation Platform**
+### 💻 Programming Languages
 
-An intelligent agricultural platform designed to provide crop recommendations using soil and environmental parameters.
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,mysql&theme=dark" />
+</p>
 
-- Crop recommendation and agricultural insights.
+### 🌐 Web Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,nodejs&theme=dark" />
+</p>
+
+### 🤖 Data Science & Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+</p>
+
+- Data Analysis
+- Machine Learning Fundamentals
+- AI Concepts
+- Data-driven Problem Solving
+
+### 🗄️ Database & Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=sqlite,fastapi&theme=dark" />
+</p>
+
+### 🛠️ Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" />
+</p>
+
+---
+
+## 03. FEATURED PROJECTS
+
+*Building technology that addresses practical problems.*
+
+### 🌾 PikMitra — Agricultural Recommendation Platform
+
+[![Project](https://img.shields.io/badge/Explore_Project-168BFF?style=flat-square&logo=github&logoColor=white)](https://github.com/prathamesh1251090275-star/PikMitra-)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00BCEB?style=flat-square&logo=googlechrome&logoColor=white)](https://pikmitra.onrender.com)
+
+An agricultural platform designed to help farmers make informed crop-related decisions through data-driven recommendations.
+
+**Key Features**
+- Crop recommendation based on agricultural parameters.
 - Soil and environmental data integration.
-- Technology: Python, React, JavaScript and SQLite.
+- Farmer-oriented interface and agricultural insights.
 
-### 🏥 MediGuard / VEYRA
-**Healthcare Intelligence Platform**
+**Tech:** React · Python · SQLite · JavaScript
 
-Working on medical intelligence features to support smarter healthcare applications.
+---
 
+### 🌱 Maharashtra Crop Recommendation System
+
+A regional crop recommendation solution incorporating agricultural and environmental parameters.
+
+**Key Features**
+- Soil nutrient and pH-based analysis.
+- Rainfall, temperature and humidity considerations.
+- Regional agricultural data integration.
+- Crop suitability scoring.
+
+**Tech:** Python · SQLite · Machine Learning Concepts
+
+---
+
+### 🏥 MediGuard / VEYRA — Healthcare Platform
+
+Exploring healthcare-focused application development with an emphasis on accessible medical information and intelligent features.
+
+**Key Features**
 - Medicine catalogue search.
 - Medical information management.
-- Healthcare-focused intelligent features.
+- Healthcare-oriented application functionality.
 
-### 🌱 Crop Recommendation System
-**Machine Learning Application**
+---
 
-A machine-learning-based crop recommendation system for Maharashtra using agricultural and environmental parameters.
+### 💻 Lab Equipment Management System
 
-- Soil nutrients and pH.
-- Temperature and humidity.
-- Rainfall and environmental conditions.
+[![Live Project](https://img.shields.io/badge/View_Live_Project-168BFF?style=flat-square&logo=googlechrome&logoColor=white)](https://lab-management-system-project.onrender.com)
 
-### 💻 Lab Management System
-**Database Management Application**
+A database-driven application designed to simplify laboratory equipment management in educational institutions.
 
-A platform designed to manage college laboratory equipment and resources.
-
+**Key Features**
 - Equipment management.
 - Database-driven operations.
-- Backend and authentication implementation.
+- User authentication and management.
+
+**Tech:** Web Development · SQL Server · Database Management
 
 ---
 
-## 🎯 CURRENT FOCUS
+## 04. CURRENTLY EXPLORING
 
-- 📘 Data Structures & Algorithms
-- 💻 Software Engineering
-- 🤖 Artificial Intelligence & Machine Learning
-- 🛠️ Full-stack application development
-- 🚀 Building practical projects and improving problem-solving skills
+| Domain | Focus |
+|:---|:---|
+| Data Science | Data analysis and data-driven insights |
+| Machine Learning | ML algorithms and fundamentals |
+| Web Development | React and full-stack applications |
+| Software Engineering | Development practices and problem solving |
+| DSA | Algorithms and data structures |
+| Python | Programming and AI/ML foundations |
+| Databases | SQL and database design |
 
 ---
 
-## 📊 GITHUB STATISTICS
+## 05. GITHUB ANALYTICS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=prathamesh1251090275-star&show_icons=true&hide_border=true&bg_color=080D1B&title_color=168BFF&text_color=C9D1D9&icon_color=00D9FF&ring_color=00D9FF" height="165" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prathamesh1251090275-star&show_icons=true&hide_border=true&bg_color=080D1B&title_color=168BFF&text_color=C9D1D9&icon_color=00D9FF&ring_color=00D9FF&include_all_commits=true" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathamesh1251090275-star&layout=compact&hide_border=true&bg_color=080D1B&title_color=168BFF&text_color=C9D1D9" height="165" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathamesh1251090275-star&layout=compact&hide_border=true&bg_color=080D1B&title_color=168BFF&text_color=C9D1D9" />
 
-<img src="https://streak-stats.demolab.com?user=prathamesh1251090275-star&hide_border=true&background=080D1B&ring=168BFF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B9BB4" width="75%" />
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=prathamesh1251090275-star&hide_border=true&background=080D1B&ring=168BFF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B9BB4" />
 
 </div>
 
 ---
 
-## 🤝 CONNECT WITH ME
+## 06. CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-080D1B?style=for-the-badge&logo=github&logoColor=00D9FF)](https://github.com/prathamesh1251090275-star)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-080D1B?style=for-the-badge&logo=linkedin&logoColor=168BFF)](https://www.linkedin.com/in/prathamesh-adarkar-38422940b/)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=prathamesh1251090275-star&bg_color=080D1B&color=00D9FF&line=168BFF&point=FFFFFF&area=true&hide_border=true)](https://github.com/prathamesh1251090275-star)
 
-### 💙 BUILD • LEARN • INNOVATE
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:168BFF,50:101B32,100:080D1B&height=100&section=footer" width="100%" />
+---
+
+## 07. LET'S CONNECT
+
+<div align="center">
+
+Interested in Data Science, Machine Learning, Web Development, software engineering and collaborative projects.
+
+<br/>
+
+<a href="https://github.com/prathamesh1251090275-star">
+<img src="https://img.shields.io/badge/GitHub-070B16?style=for-the-badge&logo=github&logoColor=00D9FF" />
+</a>
+
+<a href="https://www.linkedin.com/in/prathamesh-adarkar-38422940b/">
+<img src="https://img.shields.io/badge/LinkedIn-070B16?style=for-the-badge&logo=linkedin&logoColor=168BFF" />
+</a>
+
+<br/><br/>
+
+### BUILD. LEARN. INNOVATE.
+
+*Every commit is a step forward.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087DCE,50:101B35,100:070B16&height=120&section=footer" width="100%"/>
 
 </div>
